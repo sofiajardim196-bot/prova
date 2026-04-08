@@ -1,45 +1,45 @@
 /* Alterando a fonte e núcleos de fundo/texto */
-corpo{
-      família de fontes: Arial, sem serifa;
-      cor de fundo: #f4f4f9;
-      cor: #333333;
-      margem: 0;
-      acolchoamento: 0;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
 }
-cabeçalho{
-      cor de fundo: #2c3e50;
-      cor: branco;
-      alinhamento de texto: centro;
-      acolchoamento: 20px 0;
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
 }
-  
-/* Centralizando o conteúdo e adicionando margens
-principal{
-      largura-máxima: 800px;
-      margem: 40pxauto;
-      acolchoamento: 20px;
-      cor de fundo:branco;
-      raio-da-borda: 8px;
-      sombra de caixa: 0 4px 8px rgba(0,0,0,0,1);
-  }
-alinhamento de texto: centro;
-imagem{
-  
-      raio-da-borda: 50%;
-      margem superior: 20px;
+
+/* Centralizando o conteúdo e adicionando margens */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
 }
-botão{
-  
-      margem superior: 20px;
-      acolchoamento: 10px 20px;
-      cor de fundo: #3498db;
-      cor: branco;
-      fronteira: nenhum;
-      raio-da-borda: 5px;
-      cursor:ponteiro;
+
+img {
+    border-radius: 50%;
+    margin-top: 20px;
 }
-  
-      botão:pairar{
-      cor de fundo: #2980b9;
-        
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
 }
